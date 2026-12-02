@@ -80,6 +80,14 @@ Deploy your Rails app using Heroku. With the click of a button, you'll create a 
 
 [![Heroku Deploy Button](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/ButterCMS/rails-starter-buttercms/tree/main&env%5BRAILS_BUTTER_CMS_API_KEY%5D=check%20https://buttercms.com/settings)
 
+### Vercel
+
+The live demo runs on Vercel, built from the `Dockerfile` and `vercel.json` in this repository. It needs these environment variables:
+
+- `RAILS_BUTTER_CMS_API_KEY`: your ButterCMS API token
+- `SECRET_KEY_BASE`: a long random string, e.g. the output of `rails secret`
+- `RAILS_BUTTER_CMS_PREVIEW`: optional, `false` hides draft content
+
 ## 5. Previewing Draft Changes
 
 By default, your starter project is set up to allow previewing of draft changes saved in your ButterCMS.com account. To disable this functionality, set the following value in your .env file: `RAILS_BUTTER_CMS_PREVIEW=false`
